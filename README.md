@@ -1,10 +1,17 @@
 # 🧠 Disease Prediction System
-An **ML-powered, educational web application** that demonstrates how **machine learning, Bayesian probability, and AI** can be used to estimate disease likelihood based on symptoms and diagnostic test results.
 
-This project is designed to make **diagnostic reasoning transparent**, intuitive, and interactive - especially for students, researchers, and developers exploring medical ML concepts.
+![Python](https://img.shields.io/badge/Python-3.9-blue)
+![Flask](https://img.shields.io/badge/Flask-WebApp-green)
+![License](https://img.shields.io/badge/License-MIT-yellow)
+![Contributions Welcome](https://img.shields.io/badge/Contributions-Welcome-brightgreen)
+
+An **ML-powered educational web application** that demonstrates how **Machine Learning, Bayesian Probability, and AI** can be used to estimate disease likelihood based on symptoms and diagnostic test results.
+
+This project is designed to make **diagnostic reasoning transparent, interactive, and beginner-friendly** for students, researchers, and developers exploring medical AI concepts.
 
 ---
-## ⚠️ Disclaimer
+
+# ⚠️ Disclaimer
 
 > **Educational Use Only**
 
@@ -14,220 +21,301 @@ It is **not a medical tool** and must **not** be used for real-world diagnosis o
 Always consult a qualified healthcare professional for medical advice.
 
 ---
-## ✨ Core Highlights
+
+# ✨ Core Highlights
+
 - 🔬 Combines **Machine Learning + Bayesian Inference**
-- 📊 Visual comparison of **prior vs posterior probabilities**
+- 📊 Visual comparison of **Prior vs Posterior Probabilities**
 - 🤖 AI-powered explanations & next-step recommendations
 - 🌐 Multi-language support (English, Hindi, Gujarati, Tamil)
-- 🌙 Dark mode for better accessibility
+- 🌙 Dark mode for accessibility
 - 📘 Beginner-friendly educational explanations
+
 ---
 
-## 📑 Table of Contents
-- [Quick Start (30 seconds)](#-quick-start-30-seconds)
+# 📑 Table of Contents
+
+- [Quick Start Guide](#-quick-start-guide)
 - [Key Features](#-key-features)
-  - [Educational Features](#-educational-features)
-  - [ML Features](#-ml-features)
-  - [AI Features](#-ai-features)
-  - [Project Structure](#project-structure)
-  - [Getting Started](#getting-started-detailed)
+- [Project Structure](#-project-structure)
+- [Getting Started](#️-getting-started-detailed)
 - [Using AI-Powered Recommendations](#-using-ai-powered-recommendations)
 - [Bayes’ Theorem Explained](#-bayes-theorem-explained)
 - [Troubleshooting](#-troubleshooting)
 - [Privacy & Data Handling](#-privacy--data-handling)
 - [Dataset & Model](#-dataset--model)
+- [Contributing](#-contributing)
 - [License](#-license)
+
 ---
 
-## 🚀 Quick Start (30 seconds)
+# 🚀 Quick Start Guide
 
-### 🌐 View Online (Instant)
+## 🌐 View Online (Instant)
+
 Open in your browser:
-👉 **[https://disease-prediction-nwnu.onrender.com]**
 
-### 💻 Run Locally
+👉 https://disease-prediction-nwnu.onrender.com
+
+---
+
+## 💻 Run Locally
+
 ```bash
 git clone https://github.com/aliviahossain/Disease-prediction.git
+
 cd Disease-prediction
+
 pip install -r requirements.txt
+
 python run.py
 ```
+
 Open in your browser:
+
 👉 http://127.0.0.1:5001/
 
 That’s it 🎉
 
-## 📌 Key Features
-### 📘 Educational Features
+---
+
+# 📌 Key Features
+
+## 📘 Educational Features
+
 - Clear explanations of Prior, Likelihood, and Posterior Probability
 - Step-by-step visualization of Bayes’ Theorem
 - Interactive probability sliders for experimentation
 - Built-in glossary and help section
+
+---
+
 ## 🤖 ML Features
+
 - Symptom-based disease prediction
 - Disease selection with predefined symptom sets
 - ML-generated probability scores
 - Risk categorization (Low / Medium / High)
+
+---
+
 ## 🧠 AI Features
+
 - AI-powered interpretation of probability results
 - Suggested next steps (consultation, testing, lifestyle review)
-- Multi-language AI output:
-  - 🇬🇧 English
-  - 🇮🇳 Hindi
-  - 🇮🇳 Gujarati
-  - 🇮🇳 Tamil
 
-Powered by Google Gemini API
+### 🌐 Supported Languages
 
-## 🗂️ Project Structure
+- 🇬🇧 English
+- 🇮🇳 Hindi
+- 🇮🇳 Gujarati
+- 🇮🇳 Tamil
+
+Powered by Google Gemini API.
+
+---
+
+# 🗂️ Project Structure
+
 ```bash
 Disease-prediction/
-├── run.py                      # Application entry point
-├── dashboard.py                # Streamlit interactive dashboard
-├── requirements.txt            # Python dependencies
-├── hospital_data.csv           # Sample statistical data
+├── run.py
+├── dashboard.py
+├── requirements.txt
+├── hospital_data.csv
 ├── backend/
-│   ├── routes/                 # Flask routes (auth, ML, calculator)
-│   ├── models/                 # Database & ML models
-│   ├── utils/                  # Bayesian calculator & AI helpers
-│   ├── static/                 # JS & CSS
-│   └── templates/              # HTML templates
+│   ├── routes/
+│   ├── models/
+│   ├── utils/
+│   ├── static/
+│   └── templates/
 ├── README.md
 ├── LICENSE
 └── Scalability_report.txt
 ```
-## 🛠️ Getting Started (Detailed)
-## 1️⃣ Create a Virtual Environment (Recommended)
+
+---
+
+# 🛠️ Getting Started (Detailed)
+
+## 1️⃣ Create a Virtual Environment
 
 ```bash
 python -m venv venv
-source venv/bin/activate   # macOS/Linux
-venv\Scripts\activate      # Windows
 ```
+
+### Activate Environment
+
+#### Windows
+
+```bash
+venv\Scripts\activate
+```
+
+#### macOS/Linux
+
+```bash
+source venv/bin/activate
+```
+
+---
+
 ## 2️⃣ Install Dependencies
+
 ```bash
 pip install -r requirements.txt
 ```
+
+---
+
 ## 3️⃣ Run the Application
+
 ```bash
 python run.py
 ```
-## 🤖 Using AI-Powered Recommendations
-Enable Gemini AI (Optional but Recommended)
 
-**Step 1: Get an API Key**
+---
 
-Get your free API key from Google AI Studio
+# 🤖 Using AI-Powered Recommendations
 
-**Step 2: Configure the API Key**
+Enable Gemini AI (Optional but Recommended).
 
-Using `.env` file (recommended):
+## Step 1: Get an API Key
+
+Get your free API key from Google AI Studio.
+
+---
+
+## Step 2: Configure the API Key
+
+### Using `.env` file (Recommended)
+
 ```env
 GEMINI_API_KEY=your_api_key_here
 ```
-**Or via environment variable:**
+
+### Or via environment variable
+
 ```bash
-export GEMINI_API_KEY=your_api_key_here   # macOS/Linux
+export GEMINI_API_KEY=your_api_key_here
 ```
-## How It Works
-1) Calculate disease probability
-2) Choose a language 🌐
-3) Click “**Get AI Recommendations**”
-4) Receive:
-    - Probability interpretation
-    - Suggested next actions
-    - Medical disclaimers
-## 🧮 Bayes’ Theorem Explained
-Bayes’ Theorem updates the probability of a condition after observing new evidence, such as a test result.
-### **Formula:**
+
+---
+
+# 🧮 Bayes’ Theorem Explained
+
+Bayes’ Theorem updates the probability of a condition after observing new evidence such as a diagnostic test result.
+
+## Formula
+
 ```java
 P(A|B) = [P(B|A) × P(A)] / [P(B|A) × P(A) + P(B|¬A) × P(¬A)]
 ```
-Where:
+
+### Where
+
 - **P(A)** → Prior probability
 - **P(B|A)** → Sensitivity
 - **P(B|¬A)** → False positive rate
 - **P(A|B)** → Posterior probability
 
-This project visualizes this shift clearly using charts and explanations.
-## 🔧 Troubleshooting
-### AI Not Working?
-- Ensure `GEMINI_API_KEY` is set
+This project visualizes this probability shift using interactive explanations and charts.
+
+---
+
+# 🔧 Troubleshooting
+
+## AI Not Working?
+
+- Ensure `GEMINI_API_KEY` is configured
 - Restart the application
 - Check internet connectivity
 - Verify API quota availability
-### App Not Starting?
+
+---
+
+## App Not Starting?
+
 - Confirm Python ≥ 3.9
 - Reinstall dependencies
-- Activate virtual environment
-## 🔒 Privacy & Data Handling
+- Activate the virtual environment
 
-All image processing and probability calculations are performed **locally** on the user’s machine.  
-No images, symptoms, or personal data are uploaded, stored, or shared externally by default.
+---
 
+# 🔒 Privacy & Data Handling
 
-## 🧠 Model Architecture
+- All image processing and probability calculations are performed locally
+- No personal data is stored or transmitted
+- AI requests only include probability values (no personal identity information)
 
-The eye-disease image classification model is based on a deep convolutional neural network using a ResNet architecture inspired by:
+---
 
-He, K., Zhang, X., Ren, S., & Sun, J. (2016).  
-*Deep Residual Learning for Image Recognition*. Proceedings of the IEEE Conference on Computer Vision and Pattern Recognition (CVPR).
+# 📊 Dataset & Model
 
+## Eye Disease Dataset
 
-## 📊 Dataset Sources
+Dataset Source:
+https://www.kaggle.com/datasets/gunavenkatdoddi/eye-diseases-classification
 
-The eye-disease image prediction model was trained using the following publicly available dataset from Kaggle:
+Includes:
 
-- **Eye Diseases Classification Dataset**  
-  https://www.kaggle.com/datasets/gunavenkatdoddi/eye-diseases-classification
-
-This dataset includes labeled images for:
-
-- Normal eyes
+- Normal Eyes
 - Glaucoma
 - Diabetic Retinopathy
 - Cataract
 
-The skin-disease image prediction model was trained using the following publicly available dataset from Kaggle:
+---
 
-- **Skin Diseases Image Dataset**
-  https://www.kaggle.com/datasets/ismailpromus/skin-diseases-image-dataset
+## Skin Disease Dataset
 
-This dataset includes labeled images for the following conditions:
+Dataset Source:
+https://www.kaggle.com/datasets/ismailpromus/skin-diseases-image-dataset
+
+Includes:
 
 - Atopic Dermatitis
 - Basal Cell Carcinoma
-- Benign Keratosis-like Lesions
 - Eczema
-- Melanocytic Nevi
 - Melanoma
 - Psoriasis
-- Seborrheic Keratoses and other Benign Tumors
-- Tinea Ringworm, Candidiasis, and other Fungal Infections
-- Warts, Molluscum, and other Viral Infections
+- Viral/Fungal Skin Infections
 
-All dataset credits belong to their respective authors and contributors. 
-This project does not claim ownership of the dataset. Please refer to the dataset page for licensing and usage terms.
+---
 
-- All computations run locally
-- No personal data is stored or transmitted
-- AI requests only include probability values (no user identity)
-## 📊 Dataset & Model
-###  Dataset
-- Eye Diseases Classification Dataset (Kaggle)
-   - Normal
-   - Glaucoma
-   - Diabetic Retinopathy
-   - Cataract
-### Model Architecture
-- CNN based on ResNet
-- Inspired by He et al., 2016 - Deep Residual Learning
+## Model Architecture
 
-## 📜 License
-This project is licensed under the MIT License. See the [LICENSE](https://github.com/aliviahossain/Disease-prediction/blob/main/LICENSE) file for details.
-## 🙌 Acknowledgements
+- CNN-based architecture inspired by ResNet
+- Based on:
+  *He et al., 2016 — Deep Residual Learning for Image Recognition*
+
+---
+
+# 🤝 Contributing
+
+Contributions are welcome!
+
+To contribute:
+
+1. Fork the repository
+2. Create a feature branch
+3. Commit your changes
+4. Push the branch
+5. Open a Pull Request
+
+Please ensure your changes are clear, well-documented, and aligned with the project goals.
+
+---
+
+# 📜 License
+
+This project is licensed under the MIT License.
+
+See the LICENSE file for details.
+
+---
+
+# 🙌 Acknowledgements
+
 Created and maintained by Alivia Hossain.
 
-Contributions are welcome, feel free to open issues or pull requests.
-
-**⭐ If you find this project useful, consider giving it a star!**
+⭐ If you find this project useful, consider giving it a star!
